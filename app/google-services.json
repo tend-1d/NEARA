@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "900208571845",
+    "project_id": "neara-8951b",
+    "storage_bucket": "neara-8951b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900208571845:android:fb79b2174bd858150a07ac",
+        "android_client_info": {
+          "package_name": "com.salvah.neara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnOirIizGWwT2H5amKbB8rDgwaZ9Q6xhk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

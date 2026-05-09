@@ -1,0 +1,29 @@
+package com.salvah.neara.ui.screens.provider
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.navigation.NavController
+import com.salvah.neara.ui.components.*
+import com.salvah.neara.ui.navigation.Routes
+import com.salvah.neara.ui.theme.NearaLightBg
+
+@Composable
+fun ProviderRegistrationScreen(navController: NavController? = null) {
+    NearaPageScaffold(navController = navController) { padding ->
+        LazyColumn(Modifier.fillMaxSize().padding(padding)) {
+            item { HeaderBar("Provider Registration", "Register your service business and start receiving nearby requests") }
+            item { Row(Modifier.fillMaxWidth().padding(horizontal = 10.dp)) { DemoMetricCard("Step", "1/3", Modifier.weight(1f)); DemoMetricCard("Status", "Draft", Modifier.weight(1f)) } }
+            item { Row(Modifier.fillMaxWidth().padding(horizontal = 18.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) { Pill("Plumber", selected = true); Pill("Barber", selected = false); Pill("Electrician", selected = false);  } }
+            item { ActionCard("Business details", "Enter business name, service category and operating area.", "🏢") { navController?.navigate(Routes.PROVIDER_VERIFY) } }
+            item { ActionCard("Service coverage", "Set county, town and working radius.", "📍") { navController?.navigate(Routes.PROVIDER_BUSINESS) } }
+            item { SimpleTopActions(navController, listOf("Continue Verification" to Routes.PROVIDER_VERIFY, "Dashboard" to Routes.PROVIDER_DASH)) }
+
+            item { Spacer(Modifier.height(90.dp)) }
+        }
+    }
+}

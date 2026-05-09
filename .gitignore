@@ -1,0 +1,34 @@
+# Gradle / Android build files
+.gradle/
+build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+.local.properties
+
+# Generated outputs
+*.apk
+*.aab
+*.ap_
+outputs/
+
+# Java/Kotlin generated
+*.class
+*.dex
+
+# Logs and temporary files
+*.log
+*.tmp
+*.pid
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore / secrets
+*.jks
+*.keystore
+secrets.properties
